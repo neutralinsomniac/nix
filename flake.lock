@@ -719,11 +719,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1788668870,
-        "narHash": "sha256-DwzbsIJaLdgByFbs+BJAsEDYDNiIe6TWPhcJEoPiUg0=",
+        "lastModified": 1792973393,
+        "narHash": "sha256-qP+2qffh+4ml3ogFeX/F0u0TYYcrtTAhtnCt0UHEp7o=",
         "ref": "refs/heads/main",
-        "rev": "489b3e52918bed3f6c91bb468cbdf4571de8114d",
-        "revCount": 2463,
+        "rev": "8e941a691e96a2efdb17c269a88c33da05d2280c",
+        "revCount": 2464,
         "type": "git",
         "url": "ssh://git@github.com/neutralinsomniac/slippi-launcher"
       },
