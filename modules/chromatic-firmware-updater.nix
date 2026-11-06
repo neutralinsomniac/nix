@@ -1,4 +1,4 @@
-# MRUpdater — ModRetro Chromatic firmware updater.
+# ChromaticFirmwareUpdater (formerly MRUpdater) — ModRetro Chromatic firmware updater.
 #
 # The upstream zip contains a single AppImage whose payload is a PyInstaller
 # bundle of a PySide6 (Qt 6) app that talks to the device over libusb.
@@ -21,20 +21,20 @@
 # APPIMAGE_EXTRACT_AND_RUN makes its runtime extract to $TMPDIR instead.
 { pkgs, lib, ... }:
 let
-  mrupdater =
+  chromaticFirmwareUpdater =
     with pkgs;
     let
-      pname = "mrupdater";
+      pname = "ChromaticFirmwareUpdater";
       # Upstream URL is unversioned; the hash is what pins the release.
-      version = "2025-11-13";
+      version = "2026-10-10";
 
       zip = fetchurl {
-        url = "https://s3.us-east-1.amazonaws.com/updates.modretro.com/apps/MRUpdater-linux-x86_64.zip";
-        hash = "sha256-Tq/8JK1Upjq5g64DJ488wBHEE1bxfLY8wcbh1swZNVE=";
+        url = "https://s3.us-east-1.amazonaws.com/updates.modretro.com/apps/ChromaticFirmwareUpdater-linux-x86_64.zip";
+        hash = "sha256-COLk0PBY4DJPe9vJHSgbvCX+er9Hb191/Y8noMA0wkI=";
       };
 
       appimage = runCommand "${pname}-${version}.AppImage" { nativeBuildInputs = [ unzip ]; } ''
-        unzip -p ${zip} MRUpdater-linux-x86_64/MRUpdater-x86_64.AppImage > $out
+        unzip -p ${zip} ChromaticFirmwareUpdater-linux-x86_64/ChromaticFirmwareUpdater-x86_64.AppImage > $out
         chmod +x $out
       '';
 
@@ -61,12 +61,11 @@ let
       ];
 
       extraInstallCommands = ''
-        install -Dm444 ${appimageContents}/MRUpdater.desktop \
+        install -Dm444 ${appimageContents}/ChromaticFirmwareUpdater.desktop \
           $out/share/applications/${pname}.desktop
         install -Dm444 ${appimageContents}/icon_256x256.png \
           $out/share/icons/hicolor/256x256/apps/${pname}.png
         substituteInPlace $out/share/applications/${pname}.desktop \
-          --replace-fail 'Exec=MRUpdater' 'Exec=${pname}' \
           --replace-fail 'Icon=icon_256x256' 'Icon=${pname}'
 
         install -Dm444 ${udevRules} $out/lib/udev/rules.d/70-${pname}.rules
@@ -91,6 +90,6 @@ let
     };
 in
 lib.mkIf (pkgs.stdenv.hostPlatform.system == "x86_64-linux") {
-  environment.systemPackages = [ mrupdater ];
-  services.udev.packages = [ mrupdater ];
+  environment.systemPackages = [ chromaticFirmwareUpdater ];
+  services.udev.packages = [ chromaticFirmwareUpdater ];
 }
