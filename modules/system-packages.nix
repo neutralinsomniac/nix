@@ -15,6 +15,7 @@
       aircrack-ng
       alsa-utils
       android-tools
+      inputs.antigravity-nix.packages.${pkgs.stdenv.hostPlatform.system}.google-antigravity-cli
       binwalk
       bison
       blanket
