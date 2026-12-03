@@ -2,7 +2,7 @@
   description = "neutralinsomniac's nix config";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
     # nixpkgs-2505.url = "nixpkgs/nixos-25.05";
 
@@ -14,7 +14,7 @@
     nix-index-database.url = "github:nix-community/nix-index-database/2026-05-17-060925";
     nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
 
-    lanzaboote.url = "github:nix-community/lanzaboote/v1.0.0";
+    lanzaboote.url = "github:nix-community/lanzaboote/v1.2.0";
     lanzaboote.inputs.nixpkgs.follows = "nixpkgs";
 
     nixos-hardware.url = "github:neutralinsomniac/nixos-hardware";
@@ -71,25 +71,6 @@
       );
     in
     {
-      overlays.reticulum = import ./overlays/reticulum.nix;
-      overlays.default = import ./overlays/reticulum.nix;
-
-      nixosModules = {
-        rnsd = ./modules/rnsd.nix;
-        lxmd = ./modules/lxmd.nix;
-        rngit = ./modules/rngit.nix;
-        reticulum.imports = [
-          ./modules/rnsd.nix
-          ./modules/lxmd.nix
-          ./modules/rngit.nix
-        ];
-        default.imports = [
-          ./modules/rnsd.nix
-          ./modules/lxmd.nix
-          ./modules/rngit.nix
-        ];
-      };
-
       nixosConfigurations = builtins.listToAttrs (
         map (file: {
           name = lib.removeSuffix ".nix" file;
