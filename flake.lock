@@ -323,11 +323,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1796319007,
-        "narHash": "sha256-87Q+cDsedihfSwLeRjPeAdVTvgU74BmBrgiZ73NjAKs=",
+        "lastModified": 1796385363,
+        "narHash": "sha256-3rRxLeD2G4cytTTMgTXZspo1bf+KDXe6y8Ali3mx/FI=",
         "owner": "jj-vcs",
         "repo": "jj",
-        "rev": "7c41378fabc3603d72c4b77fc3ab77cc0aab1412",
+        "rev": "b402bb7c1406075057bca9e1769282559e69c3b8",
         "type": "github"
       },
       "original": {
@@ -568,11 +568,11 @@
     },
     "nixpkgs_6": {
       "locked": {
-        "lastModified": 1796208495,
-        "narHash": "sha256-KeofS8xUvYMTxGo4ueBKQJrxXKbece2h7bXmiAOL+Dw=",
-        "rev": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+        "lastModified": 1796759870,
+        "narHash": "sha256-mmnEk77AphSjhcMOY7CCmtB/PfQIg0iNzMWOxLbOgO0=",
+        "rev": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.838.ddb397fda8b2/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.1731.4d32be5ef474/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -757,11 +757,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796263385,
-        "narHash": "sha256-GZEHUnabM6s6gimXYDY39T0PxEeBHMaS1tQ63uBYeWw=",
+        "lastModified": 1796907052,
+        "narHash": "sha256-kOnoBOjl4MB1AQNErXGAtwudWsPDO4fQ1rvrZGqVA+w=",
         "ref": "refs/heads/main",
-        "rev": "aede79520fbacac8a7b5e5ac8a642dc3ecd1321a",
-        "revCount": 780,
+        "rev": "f5e69dbb87cab53521d18a49a2ef7d443b686c85",
+        "revCount": 819,
         "type": "git",
         "url": "ssh://git@github.com/neutralinsomniac/subvocal"
       },
