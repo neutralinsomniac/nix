@@ -757,11 +757,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796907052,
-        "narHash": "sha256-kOnoBOjl4MB1AQNErXGAtwudWsPDO4fQ1rvrZGqVA+w=",
+        "lastModified": 1798167804,
+        "narHash": "sha256-oyUQfGr4atw7IJne2RhF3ksbmq9KGLmAD4dkfpoVnKM=",
         "ref": "refs/heads/main",
-        "rev": "f5e69dbb87cab53521d18a49a2ef7d443b686c85",
-        "revCount": 819,
+        "rev": "304b17be0d78383e96bdef403dd4376923695011",
+        "revCount": 957,
         "type": "git",
         "url": "ssh://git@github.com/neutralinsomniac/subvocal"
       },
