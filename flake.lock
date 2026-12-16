@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795778859,
-        "narHash": "sha256-etpipxVzj6ha8GEJWZgAf34ilfNRlz6XwL0JqZI8rns=",
+        "lastModified": 1797794532,
+        "narHash": "sha256-hPENOGk7noiX1nF/G2NRNDRwJ5DC8BpiI7eGkkADpjw=",
         "owner": "jacopone",
         "repo": "antigravity-nix",
-        "rev": "6e1ea646aeb410cdc181403fa63a37ac5e338e4f",
+        "rev": "96528ada851e8534fc944cc55f23997b40bc2603",
         "type": "github"
       },
       "original": {
