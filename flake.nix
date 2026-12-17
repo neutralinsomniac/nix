@@ -71,6 +71,7 @@
       );
     in
     {
+      inherit inputs;
       nixosConfigurations = builtins.listToAttrs (
         map (file: {
           name = lib.removeSuffix ".nix" file;
